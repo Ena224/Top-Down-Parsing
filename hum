@@ -1,0 +1,15 @@
+S->iEtSS'|a
+S'->eS|ε
+E->b
+
+
+E→TE'
+E'→+TE'|ε
+T→FT'
+T'→*FT'|ε
+F→(E)|id
+
+
+A → non-terminal (because it’s uppercase)
+
+a → terminal (because it’s lowercase)
